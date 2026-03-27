@@ -1,0 +1,1 @@
+Down load the dataset from https://universe.roboflow.com/dog-5knjw/oyster-mushroom-yotbz to this folder and run the train and run file.
